@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: myapp-config
+data:
+  ENVIRONMENT: ""
+  NEXT_PUBLIC_API_URL: "http://myapp-backend:8080"

@@ -1,0 +1,17 @@
+# Prod: большой том, сильные ресурсы, безопасный пароль (задавайте через CI/CD).
+
+password: "REPLACE_WITH_SECURE_PASSWORD"
+
+persistence:
+  size: 10Gi
+
+resources:
+  requests:
+    memory: 512Mi
+    cpu: 250m
+  limits:
+    memory: 1Gi
+    cpu: 1000m
+
+podLabels:
+  environment: prod
